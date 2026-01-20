@@ -1,0 +1,6 @@
+Artigo: Can gamification help in software testing education? Findings from an empirical study
+Link: https://www.sciencedirect.com/science/article/pii/S0164121223000420
+Referência: BLANCO, R.; TRINIDAD, M.; SUÁREZ-CABAL, M. J.; CALDERÓN, A.; RUIZ, M.; TUYA, J. Can gamification help in software testing education? Findings from an empirical study. Journal of Systems and Software, [S.l.], v. 200, e111647, 2023. DOI: 10.1016/j.jss.2023.111647.
+Dataset: Impact of Gamification Software Testing Education
+Link: https://www.kaggle.com/datasets/agungpambudi/gamification-software-testing-education-analysis
+Justificativa: Escolhi o artigo e o dataset por tratarem do problema na educação em Engenharia de Software: como a gamificação pode aumentar engajamento e desempenho em atividades de teste de software, frequentemente percebidas como pouco atrativas.

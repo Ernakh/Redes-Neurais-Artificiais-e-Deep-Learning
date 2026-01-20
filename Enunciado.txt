@@ -1,0 +1,140 @@
+Atividade Prática – Análise de Dados para Geração de Insights e Propostas de Melhoria Organizacional
+Objetivo
+Esta atividade visa desenvolver a capacidade do aluno de utilizar dados como base para a tomada de decisão organizacional, promovendo a análise crítica de informações, a geração de percepções estratégicos e a proposição de melhorias fundamentadas tanto em evidências empíricas (dados) quanto em evidências científicas (literatura acadêmica).
+
+Descrição
+O aluno deverá selecionar uma base de dados relacionada ao seu contexto profissional ou área de atuação (ex.: vendas, marketing, logística, atendimento ao cliente, produção, tecnologia, saúde, educação, finanças, UX, entre outras) e realizar uma análise exploratória e interpretativa, para identificar problemas, oportunidades, padrões ou tendências que possam subsidiar propostas de melhoria para a empresa ou organização analisada.
+
+A base de dados poderá ser obtida a partir de fontes públicas ou privadas, conforme descrito a seguir.
+
+Fonte dos Dados
+Opção 1 – Base de Dados Pública
+O aluno poderá utilizar bases de dados públicas provenientes de plataformas especializadas, tais como:
+
+Kaggle
+
+Portais de dados abertos governamentais
+
+Repositórios acadêmicos ou institucionais
+
+A base escolhida deve apresentar relação clara com o problema organizacional analisado.
+
+Opção 2 – Base de Dados Privada (Dados Reais da Empresa)
+O uso de dados reais da empresa onde o aluno atua será permitido quando forem rigorosamente atendidas as seguintes condições:
+
+Anonimização completa dos dados, assegurando que:
+
+Nenhuma informação sensível ou pessoal seja exposta (ex.: nomes, CPF, e-mails, telefones, endereços, dados financeiros pessoais, entre outros);
+
+Os dados estejam conforme a Lei Geral de Proteção de Dados (LGPD).
+
+Autorização formal do gestor, supervisor ou responsável pela área, permitindo o uso acadêmico dos dados, mesmo que de forma anonimizada.
+
+A organização não deverá ser identificada nominalmente, sendo referenciada de forma genérica (ex.: Empresa A, Organização X, Empresa do setor Y).
+
+Etapas Obrigatórias do Trabalho
+Antes do início das etapas abaixo todos os alunos deveram apresentar no fórum com título Fórum: Atividade 1 os seguintes elementos:
+
+Artigo encontrado para fundamentação da sua argumentação e sua referência bibliográfica conforme a NBR6023;
+Dataset apresentado com o link de acesso caso seja público, se for privado somente uma descrição do conteúdo;
+Justificativa da escolha do dataset, artigo e análise a ser feita.
+O preenchimento é obrigatório e valida a presença de alunos que faltaram ou ausentaram durante o período de aula.
+
+O FÓRUM FICARÁ DISPONÍVEL ATÉ O DIA 24/01, PREECHIMENTOS APÓS A DATA SERÃO APLICADO FALTA PARA OS ALUNOS.
+
+Após o devido preenchimento, sua atividade deve seguir os pontos abaixo:
+
+Contextualização do Problema
+
+Descrição da área ou setor analisado;
+
+Justificativa da escolha da base de dados;
+
+Identificação do problema, desafio ou oportunidade organizacional.
+
+Descrição da Base de Dados
+
+Origem dos dados (pública ou privada);
+
+Tipo de dados (quantitativos, qualitativos, categóricos, temporais);
+
+Principais variáveis e volume aproximado da base.
+
+Análise Exploratória dos Dados
+
+Aplicação de estatísticas descritivas e/ou visualizações gráficas;
+
+Identificação de padrões, correlações, tendências ou anomalias;
+
+Interpretação dos resultados obtidos.
+
+Geração de Insights
+
+Principais descobertas oriundas da análise dos dados;
+
+Impactos potenciais desses insights para a organização.
+
+Propostas de Melhoria
+
+Sugestões de ações, mudanças de processo, estratégias ou decisões;
+
+Justificativa clara e objetiva, fundamentada nos dados analisados.
+
+Fundamentação Científica das Propostas
+
+O aluno deverá realizar pesquisa de artigos científicos por meio do Google Acadêmico;
+
+Os artigos devem estar diretamente relacionados ao problema analisado, às técnicas utilizadas ou ao setor de atuação;
+
+A literatura científica deverá ser utilizada para reforçar, justificar ou comparar as propostas de melhoria sugeridas;
+
+Utilizar no mínimo 3 (três) referências científicas, citadas ao longo do texto e listadas ao final do trabalho, conforme o padrão acadêmico adotado pela disciplina.
+
+Considerações Éticas
+
+Descrição das medidas adotadas para proteção e anonimização dos dados (quando aplicável);
+
+Reflexão sobre o uso responsável e ético das informações.
+
+Entrega da Apresentação
+Apresentação em slides, no formato em PDF a ser enviado nesta atividade;
+
+Linguagem técnica, clara e objetiva;
+
+Inclusão de gráficos, tabelas e interpretações textuais;
+
+Referências bibliográficas organizadas conforme o padrão definido pelo professor.
+Apresentação da Atividade
+Além da apresentação criada, o aluno deverá realizar uma apresentação oral, conforme os critérios abaixo:
+
+Criação de slides de apresentação;
+
+Tempo máximo de 5 (cinco) minutos por aluno;
+
+A apresentação deve contemplar, objetivamente:
+
+Contexto do problema;
+
+Base de dados utilizada;
+
+Principais insights obtidos;
+
+Propostas de melhoria fundamentadas nos dados e na literatura científica;
+
+Apresentação a ser realizada na próxima aula;.
+O controle do tempo faz parte da avaliação.
+
+Critérios de Avaliação
+Adequação da base de dados ao contexto profissional
+
+Qualidade da análise exploratória
+
+Clareza e relevância dos insights
+
+Coerência e viabilidade das propostas de melhoria
+
+Uso adequado da fundamentação científica
+
+Conformidade ética no uso dos dados
+
+Organização, escrita técnica e qualidade da apresentação oral
